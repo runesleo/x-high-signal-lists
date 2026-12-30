@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30",
-  "total": 24,
+  "updated_at": "2026-12-31",
+  "total": 45,
   "categories": [
     {
       "id": "solo_founders",
       "name_zh": "一人公司真变现与增长实操",
       "name_en": "Solo founders: real revenue and growth",
-      "count": 8
+      "count": 15
     },
     {
       "id": "ai_builders",
       "name_zh": "一线 AI 产品与真实工作流",
       "name_en": "Frontline AI products and real workflows",
-      "count": 8
+      "count": 15
     },
     {
       "id": "chinese_builders",
       "name_zh": "中文 AI 与独立产品实操",
       "name_en": "Chinese-language AI and indie product practice",
-      "count": 8
+      "count": 15
     }
   ],
   "accounts": [
@@ -112,6 +112,85 @@
       "status": "active"
     },
     {
+      "handle": "tdinh_me",
+      "display_name": "Tony Dinh",
+      "url": "https://x.com/tdinh_me",
+      "category": "solo_founders",
+      "language": "en",
+      "why_follow": "独立开发者，简介写明主力产品做到 $137K/月。12 月 29 日写自己做了一堆只给自己用的小应用，比如学中文、离线读 HN；以前靠公开构建顺带把产品卖出去，现在做东西太容易，卖出去反而更难了。",
+      "verified_sample_post": "https://x.com/tdinh_me/status/2137742498818855327",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "tibo_maker",
+      "display_name": "Tibo",
+      "url": "https://x.com/tibo_maker",
+      "category": "solo_founders",
+      "language": "en",
+      "why_follow": "连续做出海产品的独立开发者。12 月 23 日拆 AI 产品为什么纷纷放弃按人头收费：重度用户每次请求都烧算力，固定价格会被吃掉利润。他列了 Cursor 从 500 次请求改成 $20 用量、Replit 改按工作量计价、Intercom 的 AI 每解决一张工单收 $0.99。",
+      "verified_sample_post": "https://x.com/tibo_maker/status/2135684364549693757",
+      "verified_at": "2026-12-31",
+      "status": "active",
+      "caveat": "常发创始人文章合集和名人视频剪辑，夹着一些生活帖。"
+    },
+    {
+      "handle": "hnshah",
+      "display_name": "Hiten Shah",
+      "url": "https://x.com/hnshah",
+      "category": "solo_founders",
+      "language": "en",
+      "why_follow": "Crazy Egg、KISSmetrics 创始人。12 月 6 日拿 Notion 说事：block 本来只是产品内部的实现细节，却被拿来当计费单位；Notion 2020 年取消了免费版的 block 限制，六年后又对新的免费工作区加回来，agent 还能在用户不知情时生成几千个 block。",
+      "verified_sample_post": "https://x.com/hnshah/status/2129645046152736798",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "coreyhainesco",
+      "display_name": "Corey Haines",
+      "url": "https://x.com/coreyhainesco",
+      "category": "solo_founders",
+      "language": "en",
+      "why_follow": "做营销的，开了营销代理公司 Conversion Factory。12 月 26 日给出一张 2027 年 $250K 的 B2B SaaS 营销预算示例表：先修转化，钱多投自己能掌控的内容和高意向搜索，再单独留一笔小额测试预算。",
+      "verified_sample_post": "https://x.com/coreyhainesco/status/2136846757367775670",
+      "verified_at": "2026-12-31",
+      "status": "active",
+      "caveat": "时间线里常发他自己做的免费小工具。"
+    },
+    {
+      "handle": "marckohlbrugge",
+      "display_name": "Marc Köhlbrugge",
+      "url": "https://x.com/marckohlbrugge",
+      "category": "solo_founders",
+      "language": "en",
+      "why_follow": "做了 Product Hunt 之外的独立产品社区 WIP。12 月 17 日晒新产品 Texthyper 上线一周的数据：702 个注册，导入 80,233 篇文章，其中 66,000 篇来自同一个人；欢迎邮件问大家之前用什么，37 个人回信讲了自己的用法和想要的功能。",
+      "verified_sample_post": "https://x.com/marckohlbrugge/status/2133678674524127684",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "dickiebush",
+      "display_name": "Dickie Bush",
+      "url": "https://x.com/dickiebush",
+      "category": "solo_founders",
+      "language": "en",
+      "why_follow": "靠写作和数字产品做生意。12 月 29 日说过去 5 年数字产品卖给了 3.5 万多人，总结了几条经验，比如用户买的是结果、速度和省事，不是信息本身；每个模块先讲为什么、是什么，再讲怎么做。",
+      "verified_sample_post": "https://x.com/dickiebush/status/2137719523713122401",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "jackfriks",
+      "display_name": "jack friks",
+      "url": "https://x.com/jackfriks",
+      "category": "solo_founders",
+      "language": "en",
+      "why_follow": "独立做应用，作品有 Post Bridge。12 月 30 日公布他办的 30 天黑客松结果：按新业务 30 天的利润排名，前 12 名合计利润 $394,238，第一名 $190,517。",
+      "verified_sample_post": "https://x.com/jackfriks/status/2138310532474024196",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
       "handle": "simonw",
       "display_name": "Simon Willison",
       "url": "https://x.com/simonw",
@@ -197,6 +276,84 @@
       "why_follow": "12 月 27 日写圣诞期间随手给 Google Antigravity 发语音指令，白天陪孩子，晚上再看它做出来的东西，最后做出给建筑工人出框架图、下料单和材料清单的 FRAME。",
       "verified_sample_post": "https://x.com/LinusEkenstam/status/2137335712441655315",
       "verified_at": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "handle": "emollick",
+      "display_name": "Ethan Mollick",
+      "url": "https://x.com/emollick",
+      "category": "ai_builders",
+      "language": "en",
+      "why_follow": "沃顿商学院教授，长期亲手测 AI。12 月 28 日觉得 Gartner 那张 AI 技术成熟度曲线很怪，就让 Astra 去查：它找出 32 张 Gartner 曲线、共 1,061 个点，拿去和 Hacker News 讨论量、英国招聘广告对比，没看出什么规律，32 张里一张完整的周期都没找到。",
+      "verified_sample_post": "https://x.com/emollick/status/2137568257704165653",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "alexalbert__",
+      "display_name": "Alex Albert",
+      "url": "https://x.com/alexalbert__",
+      "category": "ai_builders",
+      "language": "en",
+      "why_follow": "在 Anthropic 做研究。12 月 21 日分享他常加进 Opus 5.6 提示词的一段话：要求做到专业人士看了也服气，时间不限，先研究真实参考做出能跑的粗版，再把大部分时间花在反复看成品、放大对比、检查相邻帧有没有闪烁上。",
+      "verified_sample_post": "https://x.com/alexalbert__/status/2135109365401309225",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "svpino",
+      "display_name": "Santiago",
+      "url": "https://x.com/svpino",
+      "category": "ai_builders",
+      "language": "en",
+      "why_follow": "做 AI 教学的工程师。12 月 30 日讲自己的 agent 流程：夜里跑的 agent 发现问题，第二个 agent 独立复核；确认了就建 GitHub issue，没确认或信息不够就先建成草稿 issue，等人看过再决定。",
+      "verified_sample_post": "https://x.com/svpino/status/2138278433843233102",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "zarazhangrui",
+      "display_name": "Zara Zhang",
+      "url": "https://x.com/zarazhangrui",
+      "category": "ai_builders",
+      "language": "en",
+      "why_follow": "做 AI 产品，平时分享自己怎么用 AI。12 月 29 日嫌 DoorDash 不太推荐没点过的新餐厅，就让 Muse 定期找附近她没点过的店，放进一个 Discovery 标签页，说用下来效果不错。",
+      "verified_sample_post": "https://x.com/zarazhangrui/status/2138001628666167740",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "nutlope",
+      "display_name": "Hassan",
+      "url": "https://x.com/nutlope",
+      "category": "ai_builders",
+      "language": "en",
+      "why_follow": "在 Together AI 负责开发者体验，做了不少开源 AI 应用。12 月 23 日开源了他在 Together 内部做的客户洞察工具，视频里讲了架构（接 Slack、Gong、Exa 等）、产品演示，以及配合 opencode 用的 MCP server。",
+      "verified_sample_post": "https://x.com/nutlope/status/2135795170218004545",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "alliekmiller",
+      "display_name": "Allie K. Miller",
+      "url": "https://x.com/alliekmiller",
+      "category": "ai_builders",
+      "language": "en",
+      "why_follow": "前亚马逊、IBM，做企业 AI 顾问。12 月 23 日写自己以前同时跑大约 45 个 agent，8 月前后开始收缩，现在已经不用了；举例说她刚交代一个 AI 盯着团队每个人对新 logo 投票，每天催两次直到完成。",
+      "verified_sample_post": "https://x.com/alliekmiller/status/2135760088950579616",
+      "verified_at": "2026-12-31",
+      "status": "active",
+      "caveat": "简介主打个人品牌，时间线里夹着活动和课程宣传。"
+    },
+    {
+      "handle": "ammaar",
+      "display_name": "Ammaar Reshi",
+      "url": "https://x.com/ammaar",
+      "category": "ai_builders",
+      "language": "en",
+      "why_follow": "在 Google AI Studio 负责产品和设计。12 月 25 日晒了一款几乎全在手机上、用 Antigravity 手机 app 花两周左右做出来的 iPhone 游戏，已经提交 App Store。",
+      "verified_sample_post": "https://x.com/ammaar/status/2136259135532319064",
+      "verified_at": "2026-12-31",
       "status": "active"
     },
     {
@@ -288,6 +445,88 @@
       "verified_at": "2026-12-30",
       "status": "active",
       "caveat": "发帖很勤，时间线里夹着线下活动和日常帖。"
+    },
+    {
+      "handle": "liangzhu_AI",
+      "display_name": "良竹",
+      "url": "https://x.com/liangzhu_AI",
+      "category": "chinese_builders",
+      "language": "zh",
+      "why_follow": "做 AI 产品出海。12 月 30 日写自己的 AI 生图、生视频出海站被 Stripe 封了，申诉维持原判；接着申请 Creem、Paddle、FastSpring、Gumroad 都被拒，最后只有 Waffo Pancake 审核通过，并写了这家支持个人接入、能提现到大陆银行卡或支付宝。",
+      "verified_sample_post": "https://x.com/liangzhu_AI/status/2138114639078834503",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "sitinme",
+      "display_name": "sitin",
+      "url": "https://x.com/sitinme",
+      "category": "chinese_builders",
+      "language": "zh",
+      "why_follow": "做出海网站，简介写做了几十个站。12 月 29 日写一个用 Stripe 收款的网站连续 3 天提不出钱，后来发现是 Stripe 往预留的客服邮箱发了验证邮件、没及时验证就暂停了提现，那封邮件他在飞书里怎么都找不到，只能让 AI 从 Cloudflare 一路查下去。",
+      "verified_sample_post": "https://x.com/sitinme/status/2137896431184728143",
+      "verified_at": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "handle": "guishou_56",
+      "display_name": "Niko",
+      "url": "https://x.com/guishou_56",
+      "category": "chinese_builders",
+      "language": "zh",
+      "why_follow": "前 360 安全开发，现在独立做出海 AI SaaS。12 月 26 日写一个小站被用户随手发到 X，一个不到 100 粉的账号推荐后不到 12 小时跑出 7000 浏览，他赶紧补了 OG 图、分享卡片和多语种适配。",
+      "verified_sample_post": "https://x.com/guishou_56/status/2136779141051830648",
+      "verified_at": "2026-12-31",
+      "status": "active",
+      "caveat": "简介写有商务合作和付费咨询。"
+    },
+    {
+      "handle": "yupi996",
+      "display_name": "程序员鱼皮",
+      "url": "https://x.com/yupi996",
+      "category": "chinese_builders",
+      "language": "zh",
+      "why_follow": "程序员鱼皮，做 AI 编程和出海产品。12 月 30 日晒第二个出海产品 VibeFather 上线一个多月的成绩：60 多笔真实订单，累计收入快 3 万元人民币，光 12 月 17 日一天就成交 8 单；上一次分享时这个产品的付费用户还是零。",
+      "verified_sample_post": "https://x.com/yupi996/status/2138125795273134358",
+      "verified_at": "2026-12-31",
+      "status": "active",
+      "caveat": "时间线里夹着课程、模板站和会员涨价的推广帖。"
+    },
+    {
+      "handle": "daluoseo",
+      "display_name": "大罗SEO",
+      "url": "https://x.com/daluoseo",
+      "category": "chinese_builders",
+      "language": "zh",
+      "why_follow": "做出海 SEO 和增长。12 月 28 日写准备进入巴西葡萄牙语市场时找了几家本地化服务商，让 Claude 给每家布置作业再检查交付，只有一家质量一直稳定，另外两家时不时出错，很快被 AI 挑出来。",
+      "verified_sample_post": "https://x.com/daluoseo/status/2137422375033659654",
+      "verified_at": "2026-12-31",
+      "status": "active",
+      "caveat": "简介写提供 SEO 咨询和外链服务。"
+    },
+    {
+      "handle": "op7418",
+      "display_name": "歸藏(guizang.ai)",
+      "url": "https://x.com/op7418",
+      "category": "chinese_builders",
+      "language": "zh",
+      "why_follow": "歸藏，长期实测 AI 图像、视频和建模。12 月 25 日用 GPT-6.3 Astra 做人形精细建模和动作绑定，写出流程：先生成参考图和 360 度视频再拆帧建模，重绘 UV 贴图，绑 167 根骨骼，再配动作、物理模拟和音效；全程只用了 Blender 和图片模型，没用 Tripo 这类 3D 模型。",
+      "verified_sample_post": "https://x.com/op7418/status/2136314128528740462",
+      "verified_at": "2026-12-31",
+      "status": "active",
+      "caveat": "发帖很勤，时间线里夹着不少转发和资讯。"
+    },
+    {
+      "handle": "bozhou_ai",
+      "display_name": "泊舟",
+      "url": "https://x.com/bozhou_ai",
+      "category": "chinese_builders",
+      "language": "zh",
+      "why_follow": "泊舟，写 AI 编程、Agent 实战和出海网站。12 月 30 日提醒小站也别以为没人扫：自动化挖洞迟早变便宜，建议用 AI 半天做出来的网站上线前，把接口鉴权、密钥有没有漏到前端、数据库权限和请求限流交给 Claude Code 或 Codex 过一遍。",
+      "verified_sample_post": "https://x.com/bozhou_ai/status/2138106603115323724",
+      "verified_at": "2026-12-31",
+      "status": "active",
+      "caveat": "简介挂了 AI 课程链接，部分帖子是转述别人的内容。"
     }
   ]
 }
