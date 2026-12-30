@@ -79,39 +79,37 @@
       "status": "active"
     },
     {
-      "handle": "johnrush",
-      "display_name": "John Rush",
-      "url": "https://x.com/johnrush",
+      "handle": "dannypostma",
+      "display_name": "Danny Postma",
+      "url": "https://x.com/dannypostma",
       "category": "solo_founders",
       "language": "en",
-      "why_follow": "用自己做的 AI agent 跑多家产品的连续创业者。12 月 28 日晒出超过 100 万独立开发者和创始人访客、收入同比增长 775%，并写明编码、增长、客服和审核都由 AI agent 自动化。",
-      "verified_sample_post": "https://x.com/johnrush/status/2137594746432303207",
+      "why_follow": "HeadshotPro 创始人。12 月 23 日写刚上线时 Google Ads 点击大约 $0.30，转化 5% 到 10%；后来竞品涌入，单次点击涨到 $4，竞价把利润打没了，赚钱的只剩 Google。",
+      "verified_sample_post": "https://x.com/dannypostma/status/2135701068701217104",
       "verified_at": "2026-12-30",
       "status": "active"
     },
     {
-      "handle": "SimonHoiberg",
-      "display_name": "Simon Høiberg",
-      "url": "https://x.com/SimonHoiberg",
+      "handle": "Kevin_Indig",
+      "display_name": "Kevin Indig",
+      "url": "https://x.com/Kevin_Indig",
       "category": "solo_founders",
       "language": "en",
-      "why_follow": "做 FeedHive 的 SaaS 创始人。12 月 22 日记录 Claude 用 20 分钟复刻 Calendly，再读 110 条评论，改掉用户讨厌的 7 处。",
-      "verified_sample_post": "https://x.com/SimonHoiberg/status/2135362762779897885",
+      "why_follow": "Growth Memo 作者。12 月 21 日写产品页已经是 ChatGPT 最常引用的页面类型，占引用的 39%；7 月大约五分之一，夏末接近五分之二，博客和指南的份额在掉。",
+      "verified_sample_post": "https://x.com/Kevin_Indig/status/2134981618255196439",
       "verified_at": "2026-12-30",
-      "status": "active",
-      "caveat": "时间线里夹着旅行和生活帖，产品实操帖的密度仍然高。"
+      "status": "active"
     },
     {
-      "handle": "marclou",
-      "display_name": "Marc Lou",
-      "url": "https://x.com/marclou",
+      "handle": "randfish",
+      "display_name": "Rand Fishkin",
+      "url": "https://x.com/randfish",
       "category": "solo_founders",
       "language": "en",
-      "why_follow": "多产品独立开发者，做 TrustMRR。12 月 25 日用 TrustMRR 上 9,700 多家、经 Stripe 等支付方核验的创业公司数据，对比 2025 年 12 月与 2026 年 12 月的月流失。",
-      "verified_sample_post": "https://x.com/marclou/status/2136426995223580856",
+      "why_follow": "SparkToro 创始人。12 月 14 日写一项研究：Claude 带来的访问 100% 被记成 direct，TikTok、Slack、ChatGPT 等也藏着来源。",
+      "verified_sample_post": "https://x.com/randfish/status/2132443266012565721",
       "verified_at": "2026-12-30",
-      "status": "active",
-      "caveat": "时间线里夹着少量生活帖。"
+      "status": "active"
     },
     {
       "handle": "simonw",
@@ -121,17 +119,6 @@
       "language": "en",
       "why_follow": "Datasette 作者。12 月 21 日亲手评测 Claude Opus 和 Sonnet 5.6，写到视频能力追上 GPT-6.3 Astra，也写到新模型被 Anthropic 的新用量政策盖过。",
       "verified_sample_post": "https://x.com/simonw/status/2135160944611459135",
-      "verified_at": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "handle": "HamelHusain",
-      "display_name": "Hamel Husain",
-      "url": "https://x.com/HamelHusain",
-      "category": "ai_builders",
-      "language": "en",
-      "why_follow": "专做 AI 评测。12 月 17 日写很多人把公开 benchmark 用错了，甚至拿它替代针对自己产品的 eval，并说明如何快速审计一个 benchmark。",
-      "verified_sample_post": "https://x.com/HamelHusain/status/2133598108437316080",
       "verified_at": "2026-12-30",
       "status": "active"
     },
@@ -191,13 +178,24 @@
       "status": "active"
     },
     {
-      "handle": "arvidkahl",
-      "display_name": "Arvid Kahl",
-      "url": "https://x.com/arvidkahl",
+      "handle": "rileybrown",
+      "display_name": "Riley Brown",
+      "url": "https://x.com/rileybrown",
       "category": "ai_builders",
       "language": "en",
-      "why_follow": "公开构建 Podscan 的独立创始人。12 月 24 日记录一次通宵 Opus 5.6 运行：Claude 找出 35 条慢查询，其中 8 条提速 99% 以上，改动都要测试全绿。",
-      "verified_sample_post": "https://x.com/arvidkahl/status/2136156769550303252",
+      "why_follow": "做 AI 视频的作者。12 月 28 日讲自己怎么用 Codex、Claude Code、Antigravity 和 Grok Build 剪视频，并按任务挑模型。",
+      "verified_sample_post": "https://x.com/rileybrown/status/2137649028879859923",
+      "verified_at": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "handle": "LinusEkenstam",
+      "display_name": "Linus Ekenstam",
+      "url": "https://x.com/LinusEkenstam",
+      "category": "ai_builders",
+      "language": "en",
+      "why_follow": "12 月 27 日写圣诞期间随手给 Google Antigravity 发语音指令，白天陪孩子，晚上再看它做出来的东西，最后做出给建筑工人出框架图、下料单和材料清单的 FRAME。",
+      "verified_sample_post": "https://x.com/LinusEkenstam/status/2137335712441655315",
       "verified_at": "2026-12-30",
       "status": "active"
     },
@@ -209,39 +207,6 @@
       "language": "zh",
       "why_follow": "玉伯。12 月 29 日写不少 AI 应用创业者很悲观，但走出极客圈去找用户聊，会发现到处是难点、遍地是需求，需求和模型之间隔着很深的坑。",
       "verified_sample_post": "https://x.com/lifesinger/status/2137940981777625420",
-      "verified_at": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "handle": "waylybaye",
-      "display_name": "Baye",
-      "url": "https://x.com/waylybaye",
-      "category": "chinese_builders",
-      "language": "zh",
-      "why_follow": "靠卖 App 为生的独立开发者。12 月 28 日给出实测：让 AI 精简 iOS 模拟器后，进程从 170 个降到几十个，内存从 2G 以上降到 600M 左右。",
-      "verified_sample_post": "https://x.com/waylybaye/status/2137524715971661926",
-      "verified_at": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "handle": "vikingmute",
-      "display_name": "Viking",
-      "url": "https://x.com/vikingmute",
-      "category": "chinese_builders",
-      "language": "zh",
-      "why_follow": "独立开发者。12 月 25 日写下还原设计概念图的做法：出图、编码、并排对比、最多循环 5 轮，再另开一个 sub agent 找出最大的 3 处视觉差距。",
-      "verified_sample_post": "https://x.com/vikingmute/status/2136355829158961176",
-      "verified_at": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "handle": "dotey",
-      "display_name": "宝玉",
-      "url": "https://x.com/dotey",
-      "category": "chinese_builders",
-      "language": "zh",
-      "why_follow": "宝玉，把海外一手 AI 实战讲成中文。12 月 27 日解释 “shift left”：每当发现自己在纠正智能体，就让它把检查前置，并放到软件开发生命周期里说明。",
-      "verified_sample_post": "https://x.com/dotey/status/2137109582929449404",
       "verified_at": "2026-12-30",
       "status": "active"
     },
@@ -279,16 +244,50 @@
       "status": "active"
     },
     {
-      "handle": "gefei55",
-      "display_name": "哥飞",
-      "url": "https://x.com/gefei55",
+      "handle": "easychen",
+      "display_name": "EasyChen",
+      "url": "https://x.com/easychen",
       "category": "chinese_builders",
       "language": "zh",
-      "why_follow": "哥飞，做出海工具站和 SEO。12 月 24 日用一个 2024 年经谷歌广告注册、两年多仍在付款的用户，说明定价不能只有订阅，还要加一次性积分包。",
-      "verified_sample_post": "https://x.com/gefei55/status/2135898921721635182",
+      "why_follow": "独立开发者。12 月 24 日写微信官方二维码接口返回的 URL，在 4% 到 5% 的用户电脑上打不开；按每天 1 万访客算，会丢掉 400 到 500 人。",
+      "verified_sample_post": "https://x.com/easychen/status/2136091144194793978",
       "verified_at": "2026-12-30",
       "status": "active",
-      "caveat": "公开简介带付费社群推广，收费和定价相关的实操内容仍然具体。"
+      "caveat": "简介写明信息流里有日语、二次元和 R18 内容，关注前要自己判断。"
+    },
+    {
+      "handle": "AxtonLiu",
+      "display_name": "Axton",
+      "url": "https://x.com/AxtonLiu",
+      "category": "chinese_builders",
+      "language": "zh",
+      "why_follow": "12 月 25 日实测：Claude Fable 5.2 的 XHigh 比 High 贵将近两成，4 道题一道没赢，其中一道把木桌动画的桌面打穿了 12 个洞。三家共 18 档，花了 40 多个小时。",
+      "verified_sample_post": "https://x.com/AxtonLiu/status/2136552607594537435",
+      "verified_at": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "handle": "tualatrix",
+      "display_name": "图拉鼎",
+      "url": "https://x.com/tualatrix",
+      "category": "chinese_builders",
+      "language": "zh",
+      "why_follow": "图拉鼎，做 Mac 独立产品。12 月 29 日写花几小时让 GPT-6.3 Astra 给老产品重做 App Store 截图，13 种语言、每种语言 5 张，合计 325 张。",
+      "verified_sample_post": "https://x.com/tualatrix/status/2137909945719017740",
+      "verified_at": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "handle": "GoSailGlobal",
+      "display_name": "Jason Zhu",
+      "url": "https://x.com/GoSailGlobal",
+      "category": "chinese_builders",
+      "language": "zh",
+      "why_follow": "12 月 28 日发第 12 期出海选品周报：自己数了 8 家收款平台当周新挂出的收款链接，新卖家 8,016 个，并写了大家在卖什么。",
+      "verified_sample_post": "https://x.com/GoSailGlobal/status/2137420789142233549",
+      "verified_at": "2026-12-30",
+      "status": "active",
+      "caveat": "发帖很勤，时间线里夹着线下活动和日常帖。"
     }
   ]
 }
